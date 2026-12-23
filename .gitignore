@@ -1,0 +1,9 @@
+.DS_Store
+.env
+.env.*
+__pycache__/
+.venv/
+*.dmg
+*.zip
+*.app/
+*.sha256
